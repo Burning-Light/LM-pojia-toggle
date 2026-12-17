@@ -1,0 +1,30 @@
+{
+  "name": "dsh-pojia-toggle",
+  "version": "0.1.0",
+  "description": "独立浮动开关：切换 dsh-pojia 破甲插件的启用状态。独立于插件本体，关闭 dsh-pojia 后开关仍可用。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "files": [
+    "client.js",
+    "lib/index.js",
+    "cordis.patch.yml",
+    "package.json"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  }
+}

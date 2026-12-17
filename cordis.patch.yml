@@ -1,0 +1,5 @@
+# >>> dsh-pojia-toggle managed block
+- insert:
+    - id: dsh-pojia-toggle
+      name: 'dsh-pojia-toggle'
+# <<< dsh-pojia-toggle managed block
